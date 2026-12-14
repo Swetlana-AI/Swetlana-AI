@@ -76,12 +76,12 @@ Easiest way to reach me is via X/Twitter: [@Swetlanaai](https://x.com/Swetlanaai
       <a href="https://swetlana-ai.github.io/terroir-vinyard/">Launch app ↗</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://swetlana-ai.github.io/bread-baking/">
+      <a href="https://swetlana-ai.github.io/little-bakery/">
         <img src="previews/bread-baking.png" width="100%" alt="Bread Baking Simulator">
       </a>
       <h3>Bread Baking Simulator</h3>
       <p>Experiment with ingredients, proportions and baking techniques to create different types of bread.</p>
-      <a href="https://swetlana-ai.github.io/bread-baking/">Launch app ↗</a>
+      <a href="https://swetlana-ai.github.io/little-bakery/">Launch app ↗</a>
     </td>
   </tr>
   <tr>
