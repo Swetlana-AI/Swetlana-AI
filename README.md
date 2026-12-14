@@ -84,24 +84,6 @@ Easiest way to reach me is via X/Twitter: [@Swetlanaai](https://x.com/Swetlanaai
       <a href="https://swetlana-ai.github.io/little-bakery/">Launch app ↗</a>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://swetlana-ai.github.io/random-wheel-generator/">
-        <img src="previews/random-wheel.png" width="100%" alt="Random Wheel Generator">
-      </a>
-      <h3>Random Wheel Generator</h3>
-      <p>A customizable spinning wheel for random selections, decisions and playful experiments.</p>
-      <a href="https://swetlana-ai.github.io/random-wheel-generator/">Launch app ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://swetlana-ai.github.io/labyrinth/">
-        <img src="previews/labyrinth.png" width="100%" alt="Labyrinth">
-      </a>
-      <h3>Labyrinth</h3>
-      <p>A minimalist interactive maze game exploring spatial navigation and discovery.</p>
-      <a href="https://swetlana-ai.github.io/labyrinth/">Launch app ↗</a>
-    </td>
-  </tr>
 </table>
 
 
