@@ -11,7 +11,99 @@ Easiest way to reach me is via X/Twitter: [@Swetlanaai](https://x.com/Swetlanaai
 
 # Github-hosted Projects
 
-![Timeline Studio](previews/timeline-studio.png)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://swetlana-ai.github.io/tiny-mind/">
+        <img src="previews/tiny-mind.png" width="100%" alt="Tiny Mind">
+      </a>
+      <h3>Tiny Mind</h3>
+      <p>Train a miniature language model on your own corpus and explore how machines learn linguistic patterns.</p>
+      <a href="https://swetlana-ai.github.io/tiny-mind/">Launch app ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://swetlana-ai.github.io/neural-visualizer/">
+        <img src="previews/neural-visualizer.png" width="100%" alt="Neural Visualizer">
+      </a>
+      <h3>Neural Visualizer</h3>
+      <p>Explore semantic relationships and word embeddings in an interactive three-dimensional space.</p>
+      <a href="https://swetlana-ai.github.io/neural-visualizer/">Launch app ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://swetlana-ai.github.io/timeline-studio/">
+        <img src="previews/timeline-studio.png" width="100%" alt="Timeline Studio">
+      </a>
+      <h3>Timeline Studio</h3>
+      <p>Create, visualize and export interactive timelines. Supports AI-assisted JSON workflows.</p>
+      <a href="https://swetlana-ai.github.io/timeline-studio/">Launch app ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://swetlana-ai.github.io/mdfication/">
+        <img src="previews/mdfication.png" width="100%" alt="MDfication">
+      </a>
+      <h3>MDfication</h3>
+      <p>Translate personal knowledge, identity and context into structured Markdown files for AI collaboration.</p>
+      <a href="https://swetlana-ai.github.io/mdfication/">Launch app ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://swetlana-ai.github.io/kinetic-typography-studio/">
+        <img src="previews/kinetic-typography.png" width="100%" alt="Kinetic Typography Studio">
+      </a>
+      <h3>Kinetic Typography Studio</h3>
+      <p>Transform words and phrases into expressive animated typography and visual compositions.</p>
+      <a href="https://swetlana-ai.github.io/kinetic-typography-studio/">Launch app ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://swetlana-ai.github.io/terminal-animation-generator/">
+        <img src="previews/terminal-animation.png" width="100%" alt="Terminal Animation Generator">
+      </a>
+      <h3>Terminal Animation Generator</h3>
+      <p>Generate customizable terminal animations for videos, presentations and creative projects.</p>
+      <a href="https://swetlana-ai.github.io/terminal-animation-generator/">Launch app ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://swetlana-ai.github.io/winemaking/">
+        <img src="previews/winemaking.png" width="100%" alt="Winemaking Simulator">
+      </a>
+      <h3>Winemaking Simulator</h3>
+      <p>Discover how environmental conditions and production decisions shape the character of wine.</p>
+      <a href="https://swetlana-ai.github.io/winemaking/">Launch app ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://swetlana-ai.github.io/bread-baking/">
+        <img src="previews/bread-baking.png" width="100%" alt="Bread Baking Simulator">
+      </a>
+      <h3>Bread Baking Simulator</h3>
+      <p>Experiment with ingredients, proportions and baking techniques to create different types of bread.</p>
+      <a href="https://swetlana-ai.github.io/bread-baking/">Launch app ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://swetlana-ai.github.io/random-wheel-generator/">
+        <img src="previews/random-wheel.png" width="100%" alt="Random Wheel Generator">
+      </a>
+      <h3>Random Wheel Generator</h3>
+      <p>A customizable spinning wheel for random selections, decisions and playful experiments.</p>
+      <a href="https://swetlana-ai.github.io/random-wheel-generator/">Launch app ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://swetlana-ai.github.io/labyrinth/">
+        <img src="previews/labyrinth.png" width="100%" alt="Labyrinth">
+      </a>
+      <h3>Labyrinth</h3>
+      <p>A minimalist interactive maze game exploring spatial navigation and discovery.</p>
+      <a href="https://swetlana-ai.github.io/labyrinth/">Launch app ↗</a>
+    </td>
+  </tr>
+</table>
+
 
 # Where I'm Active & What I Do:
 
