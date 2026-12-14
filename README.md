@@ -50,12 +50,12 @@ Easiest way to reach me is via X/Twitter: [@Swetlanaai](https://x.com/Swetlanaai
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://swetlana-ai.github.io/kinetic-typography-studio/">
-        <img src="previews/kinetic-typography.png" width="100%" alt="Kinetic Typography Studio">
+      <a href="https://swetlana-ai.github.io/genie/">
+        <img src="previews/genie.png" width="100%" alt="Genie">
       </a>
-      <h3>Kinetic Typography Studio</h3>
-      <p>Transform words and phrases into expressive animated typography and visual compositions.</p>
-      <a href="https://swetlana-ai.github.io/kinetic-typography-studio/">Launch app ↗</a>
+      <h3>Genie</h3>
+      <p>Just my 3rd eye answering your questions.</p>
+      <a href="https://swetlana-ai.github.io/genie/">Launch app ↗</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://swetlana-ai.github.io/terminal-animation-generator/">
