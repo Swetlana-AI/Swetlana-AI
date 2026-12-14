@@ -59,7 +59,7 @@ Easiest way to reach me is via X/Twitter: [@Swetlanaai](https://x.com/Swetlanaai
     </td>
     <td width="50%" valign="top">
       <a href="https://swetlana-ai.github.io/terminal-animation-generator/">
-        <img src="previews/terminal-animation.png" width="100%" alt="Terminal Animation Generator">
+        <img src="previews/terminal-animation generator.png" width="100%" alt="Terminal Animation Generator">
       </a>
       <h3>Terminal Animation Generator</h3>
       <p>Generate customizable terminal animations for videos, presentations and creative projects.</p>
