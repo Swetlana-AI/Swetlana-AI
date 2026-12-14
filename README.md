@@ -22,8 +22,8 @@ Easiest way to reach me is via X/Twitter: [@Swetlanaai](https://x.com/Swetlanaai
       <a href="https://swetlana-ai.github.io/tiny-mind/">Launch app ↗</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://swetlana-ai.github.io/neural-visualizer/">
-        <img src="previews/neural-visualizer.png" width="100%" alt="Neural Visualizer">
+      <a href="https://swetlana-ai.github.io/latent-universe/">
+        <img src="previews/latent-universe.png" width="100%" alt="Latent Universe">
       </a>
       <h3>Neural Visualizer</h3>
       <p>Explore semantic relationships and word embeddings in an interactive three-dimensional space.</p>
