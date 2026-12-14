@@ -68,12 +68,12 @@ Easiest way to reach me is via X/Twitter: [@Swetlanaai](https://x.com/Swetlanaai
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://swetlana-ai.github.io/winemaking/">
-        <img src="previews/winemaking.png" width="100%" alt="Winemaking Simulator">
+      <a href="https://swetlana-ai.github.io/terroir-vinyard/">
+        <img src="previews/terroir.png" width="100%" alt="Winemaking Simulator">
       </a>
       <h3>Winemaking Simulator</h3>
       <p>Discover how environmental conditions and production decisions shape the character of wine.</p>
-      <a href="https://swetlana-ai.github.io/winemaking/">Launch app ↗</a>
+      <a href="https://swetlana-ai.github.io/terroir-vinyard/">Launch app ↗</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://swetlana-ai.github.io/bread-baking/">
