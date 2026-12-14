@@ -40,7 +40,7 @@ Easiest way to reach me is via X/Twitter: [@Swetlanaai](https://x.com/Swetlanaai
       <a href="https://swetlana-ai.github.io/timeline-studio/">Launch app ↗</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://swetlana-ai.github.io/mdfication/">
+      <a href="https://swetlana-ai.github.io/mdfication-tool/">
         <img src="previews/mdfication.png" width="100%" alt="MDfication">
       </a>
       <h3>MDfication</h3>
