@@ -9,6 +9,10 @@ I'm open to collaboration proposals, interviews, and generally to people who do 
 
 Easiest way to reach me is via X/Twitter: [@Swetlanaai](https://x.com/Swetlanaai)
 
+# Github-hosted Projects
+
+![Timeline Studio](previews/timeline-studio.png)
+
 # Where I'm Active & What I Do:
 
 ## Youtube
