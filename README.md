@@ -45,7 +45,7 @@ Easiest way to reach me is via X/Twitter: [@Swetlanaai](https://x.com/Swetlanaai
       </a>
       <h3>MDfication</h3>
       <p>Translate personal knowledge, identity and context into structured Markdown files for AI collaboration.</p>
-      <a href="https://swetlana-ai.github.io/mdfication/">Launch app ↗</a>
+      <a href="https://swetlana-ai.github.io/mdfication-tool/">Launch app ↗</a>
     </td>
   </tr>
   <tr>
