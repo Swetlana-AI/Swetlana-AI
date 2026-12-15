@@ -84,6 +84,24 @@ Easiest way to reach me is via X/Twitter: [@Swetlanaai](https://x.com/Swetlanaai
       <a href="https://swetlana-ai.github.io/little-bakery/">Launch app ↗</a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://swetlana-ai.github.io/celestial-bodies/">
+        <img src="previews/celestial-bodies.png" width="100%" alt="Celestial Bodies zodiac wheel and planetary aspects">
+      </a>
+      <h3>Celestial Bodies</h3>
+      <p>Explore current planetary positions, retrogrades and aspects on an interactive zodiac wheel.</p>
+      <a href="https://swetlana-ai.github.io/celestial-bodies/">Launch app ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://swetlana-ai.github.io/AI-News/">
+        <img src="previews/ai-news.png" width="100%" alt="AI News daily digest with headlines and commentary">
+      </a>
+      <h3>AI News</h3>
+      <p>Read the daily AI digest with short commentary or search past editions by name or topic.</p>
+      <a href="https://swetlana-ai.github.io/AI-News/">Read the digest ↗</a>
+    </td>
+  </tr>
 </table>
 
 
