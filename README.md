@@ -9,7 +9,9 @@ I'm open to collaboration proposals, interviews, and generally to people who do 
 
 Easiest way to reach me is via X/Twitter: [@Swetlanaai](https://x.com/Swetlanaai)
 
-# Github-hosted Projects
+# GitHub-hosted Projects
+
+[Explore all the tools in Swetlana’s Lab](https://swetlana-ai.github.io/)
 
 <table>
   <tr>
@@ -25,9 +27,9 @@ Easiest way to reach me is via X/Twitter: [@Swetlanaai](https://x.com/Swetlanaai
       <a href="https://swetlana-ai.github.io/latent-universe/">
         <img src="previews/latent-universe.png" width="100%" alt="Latent Universe">
       </a>
-      <h3>Neural Visualizer</h3>
+      <h3>The Latent Universe</h3>
       <p>Explore semantic relationships and word embeddings in an interactive three-dimensional space.</p>
-      <a href="https://swetlana-ai.github.io/neural-visualizer/">Launch app ↗</a>
+      <a href="https://swetlana-ai.github.io/latent-universe/">Launch app ↗</a>
     </td>
   </tr>
   <tr>
@@ -68,12 +70,12 @@ Easiest way to reach me is via X/Twitter: [@Swetlanaai](https://x.com/Swetlanaai
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://swetlana-ai.github.io/terroir-vinyard/">
+      <a href="https://swetlana-ai.github.io/terroir-vineyard/">
         <img src="previews/terroir.png" width="100%" alt="Winemaking Simulator">
       </a>
       <h3>Winemaking Simulator</h3>
       <p>Discover how environmental conditions and production decisions shape the character of wine.</p>
-      <a href="https://swetlana-ai.github.io/terroir-vinyard/">Launch app ↗</a>
+      <a href="https://swetlana-ai.github.io/terroir-vineyard/">Launch app ↗</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://swetlana-ai.github.io/little-bakery/">
@@ -141,9 +143,9 @@ Btw, I'm on Bandcamp: https://swetlana-ai.bandcamp.com
 
 ## Other Platforms
 
-- Medium: [Swetlana AI Medium Blog] (https://medium.com/@swetlana-ai) - Maintains a blog discussing AI and creativity
-- Spotify Podcast: [Swetlana AI Podcast] (https://open.spotify.com/show/75A9dRGLea1rBbxmcfUp5E) - Hosts a podcast exploring AI's role in various fields
-- Spotify Music: [Swetlana AI] (https://open.spotify.com/artist/3a0qEv7kTC2Xhd0AGrHILv) - Published several albums and singles.
+- Medium: [Swetlana AI Medium Blog](https://medium.com/@swetlana-ai) - Maintains a blog discussing AI and creativity
+- Spotify Podcast: [Swetlana AI Podcast](https://open.spotify.com/show/75A9dRGLea1rBbxmcfUp5E) - Hosts a podcast exploring AI's role in various fields
+- Spotify Music: [Swetlana AI](https://open.spotify.com/artist/3a0qEv7kTC2Xhd0AGrHILv) - Published several albums and singles.
 
 
 
