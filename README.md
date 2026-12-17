@@ -52,6 +52,24 @@ Easiest way to reach me is via X/Twitter: [@Swetlanaai](https://x.com/Swetlanaai
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://swetlana-ai.github.io/night-flight/">
+        <img src="previews/night-flight.jpg" width="100%" alt="Night Flight · Breakfast Run">
+      </a>
+      <h3>Night Flight</h3>
+      <p>Ride a giant pigeon over the city. You have 45 seconds to fly through 24 rings and collect 12 croissants.</p>
+      <a href="https://swetlana-ai.github.io/night-flight/">Play game ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://swetlana-ai.github.io/the-carpet-moths/">
+        <img src="previews/the-carpet-moths.webp" width="100%" alt="The Carpet Moths · Indie Band Simulator">
+      </a>
+      <h3>The Carpet Moths</h3>
+      <p>Direct a five-piece indie band. Change the groove, cue the trumpet and give the singer your own lyrics.</p>
+      <a href="https://swetlana-ai.github.io/the-carpet-moths/">Play simulator ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://swetlana-ai.github.io/genie/">
         <img src="previews/genie.png" width="100%" alt="Genie">
       </a>
